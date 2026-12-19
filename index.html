@@ -1,549 +1,330 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>Jiwoo Song | Research</title>
-  <meta name="description" content="Jiwoo Song — research in dynamical systems and multi-disciplinary design and optimization." />
-  <script src="https://cdn.tailwindcss.com"></script>
-
-  <!-- Optional: nicer typography (safe to keep) -->
-  <style>
-    html { scroll-behavior: smooth; }
-  </style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jiwoo Song | Aerospace Engineering at Penn State</title>
+  <meta name="description" content="Jiwoo Song is a Ph.D. candidate in aerospace engineering at Penn State studying nonlinear dynamics, machine learning, and rotorcraft design.">
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/site.css">
+  <script defer src="assets/site.js"></script>
 </head>
 
-<body class="bg-white text-slate-900">
-  <!-- Top bar -->
-  <div class="sticky top-0 z-50 bg-white/85 backdrop-blur border-b border-slate-200">
-    <div class="max-w-5xl mx-auto px-6 py-3 flex items-center justify-between">
-      <a href="#top" class="font-semibold tracking-tight">Jiwoo Song</a>
-      <nav class="hidden sm:flex gap-5 text-sm text-slate-600">
-        <a class="hover:text-slate-900" href="#about">About</a>
-        <a class="hover:text-slate-900" href="#research">Research</a>
-        <a class="hover:text-slate-900" href="#publications">Publications</a>
-        <a class="hover:text-slate-900" href="#teaching">Teaching</a>
-        <a class="hover:text-slate-900" href="#contact">Contact</a>
-        <a href="notes/" class="hover:text-black">Notes</a>
+<body id="top">
+  <a class="skip" href="#about">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top"><img src="assets/mark.svg" width="44" height="34" alt="">Jiwoo Song</a>
+      <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="navigation" hidden>
+        Menu
+        <svg viewBox="0 0 24 24" class="icon" aria-hidden="true"><path d="M3 5h18M3 12h18M3 19h18"/></svg>
+      </button>
+      <nav id="navigation" aria-label="Main">
+        <a href="#about" aria-current="location">About</a>
+        <a href="#research">Research</a>
+        <a href="#publications">Publications</a>
+        <a href="#teaching">Teaching</a>
+        <a href="notes/">Notes</a>
+        <a href="#contact">Contact</a>
       </nav>
-      <a href="#contact"
-         class="text-sm rounded-full px-4 py-2 border border-slate-300 hover:border-slate-400 hover:bg-slate-50">
-        Get in touch
+      <a class="cv" href="CV.pdf" aria-label="View curriculum vitae (PDF)">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M14 2H5v20h14V7l-5-5Zm0 0v6h5M9 12h6m-6 4h6"/>
+        </svg>
+        CV
       </a>
     </div>
-  </div>
+  </header>
 
-  <main id="top" class="max-w-5xl mx-auto px-6">
-    <!-- Hero -->
-    <section class="pt-14 pb-12 relative overflow-hidden">
-      <!-- Background figure -->
-      <div class="absolute inset-0 z-0 pointer-events-none">
-        <img
-          src="assets/torus.png"
-          alt=""
-          aria-hidden="true"
-          class="absolute left-1/2 top-1/2 w-[120%] max-w-none
-                -translate-x-1/2 -translate-y-1/2
-                opacity-30 blur-[1px] saturate-150"
-        />
-        <!-- Readability overlay: tweak these numbers -->
-        <div class="absolute inset-0 bg-white/45 backdrop-blur-[1px]"></div>
-
-        <!-- Optional: soft fade at bottom into the page -->
-        <div class="absolute inset-x-0 bottom-0 h-32 bg-gradient-to-b from-transparent to-white"></div>
+  <main>
+    <section id="about" tabindex="-1" aria-labelledby="name">
+      <div class="wrap introduction">
+        <div class="identity">
+          <h1 id="name">Jiwoo Song</h1>
+          <p class="role">Ph.D. Candidate in Aerospace Engineering</p>
+          <p class="university">The Pennsylvania State University</p>
+        </div>
+        <img class="portrait" src="assets/me_.jpeg" alt="Jiwoo Song" width="1280" height="1279" fetchpriority="high">
+        <p class="bio">
+          I use operator theory and machine learning to build reduced-order models of nonlinear systems.
+          I study how well these models predict chaotic flows and aircraft flutter.
+          I also work on the structural design of composite rotor blades.
+        </p>
+        <div class="profiles">
+          <a href="mailto:jzs6565@psu.edu">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+              <rect x="2" y="4.5" width="20" height="15" rx="2.5"/>
+              <path d="m3 6 9 7 9-7"/>
+            </svg>
+            Email
+          </a>
+          <a href="https://scholar.google.com/citations?user=eOgOXM0AAAAJ&amp;hl=en">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="m1 9 11-5 11 5-11 5Z" fill="currentColor" stroke-width="1"/>
+              <path d="M5 12.8v4.3q7 5 14 0v-4.3L12 16Z" fill="currentColor" stroke="none"/>
+              <path d="M22 10v6"/>
+            </svg>
+            Google Scholar
+          </a>
+          <a href="https://github.com/jws625">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path fill="currentColor" stroke="none" d="M12 .8A11.45 11.45 0 0 0 8.38 23.1c.58.1.78-.24.78-.55v-2.13c-3.18.68-3.86-1.35-3.86-1.35-.52-1.32-1.27-1.67-1.27-1.67-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.02 1.75 2.68 1.25 3.33.96.11-.74.4-1.25.73-1.54-2.54-.29-5.22-1.27-5.22-5.66 0-1.25.45-2.27 1.18-3.07-.12-.29-.51-1.46.12-3.04 0 0 .96-.31 3.15 1.17a10.9 10.9 0 0 1 5.74 0c2.18-1.48 3.14-1.17 3.14-1.17.63 1.58.24 2.75.12 3.04.74.8 1.19 1.82 1.19 3.07 0 4.4-2.68 5.37-5.24 5.65.42.36.78 1.06.78 2.15v3.11c0 .31.21.66.79.55A11.45 11.45 0 0 0 12 .8Z"/>
+            </svg>
+            GitHub
+          </a>
+          <a href="https://www.linkedin.com/in/jiwoo-song-47367b1a2/">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+              <rect x="1.5" y="1.5" width="21" height="21" rx="2" fill="currentColor" stroke="none"/>
+              <circle cx="6.5" cy="7" r="1.65" fill="white" stroke="none"/>
+              <path stroke="white" stroke-linecap="butt" stroke-width="2.9" d="M6.5 10v9M11.5 10v9m0-5.3c1-4.2 6.2-4.2 6.2.2V19"/>
+            </svg>
+            LinkedIn
+          </a>
+        </div>
       </div>
-      
-      <div class="relative z-10 grid md:grid-cols-[1.4fr_0.6fr] gap-10 items-start">
-        <div>
-          <p class="text-sm text-slate-500">Research • Reduced Order Modeling • Dynamical Systems • Machine Learning</p>
-          <h1 class="mt-3 text-4xl sm:text-5xl font-semibold tracking-tight">
-            Jiwoo Song
-          </h1>
-          <p class="mt-4 text-lg text-slate-700 leading-8">
-            I work on <span class="font-medium">operator-theoretic learning</span> for nonlinear dynamics—especially
-            <span class="font-medium">Koopman spectral analysis</span>, <span class="font-medium">kernel methods</span>,
-            and <span class="font-medium">numerical algorithms</span>, <span class="font-medium">multi-disciplinary design optimization</span> that stay stable at scale.
-          </p>
+    </section>
 
-          <div class="mt-6 flex flex-wrap gap-3 text-sm">
-            <a class="rounded-full px-4 py-2 bg-slate-900 text-white hover:bg-slate-800"
-               href="#research">See research</a>
-
-            <a class="rounded-full px-4 py-2 border border-slate-300 hover:bg-slate-50"
-               href="https://github.com/jws625" target="_blank" rel="noreferrer">GitHub</a>
-
-            <a class="rounded-full px-4 py-2 border border-slate-300 hover:bg-slate-50"
-               href="https://scholar.google.com/citations?user=eOgOXMOAAAAJ&hl=en" target="_blank" rel="noreferrer">Google Scholar</a>
-
-            <a class="rounded-full px-4 py-2 border border-slate-300 hover:bg-slate-50"
-               href="https://www.linkedin.com/in/jiwoo-song-47367b1a2/" target="_blank" rel="noreferrer">LinkedIn</a>
-
-            <a class="rounded-full px-4 py-2 border border-slate-300 hover:bg-slate-50"
-               href="CV.pdf" target="_blank" rel="noreferrer">CV (PDF)</a>
-          </div>
-
-          <div class="mt-8 grid sm:grid-cols-3 gap-4">
-            <div class="rounded-2xl border border-slate-200 p-5">
-              <!-- <p class="text-sm text-slate-500">Focus</p> -->
-              <p class="mt-2 font-medium">Dynamical System</p>
-              <p class="mt-1 text-sm text-slate-600 leading-6">
-                Stability, coherent modes, resolvent & pseudospectra for nonlinear systems.
-              </p>
-            <div class="rounded-2xl border border-slate-200 p-5">
-              <!-- <p class="text-sm text-slate-500">Tools</p> -->
-              <p class="mt-2 font-medium">Design Optimization</p>
-              <p class="mt-1 text-sm text-slate-600 leading-6">
-                Rotorcraft blade internal structural optimization
-              </p>
+    <div class="wrap">
+      <section id="research" class="section" aria-labelledby="research-title">
+        <div class="section-heading">
+          <h2 id="research-title">Research</h2>
+          <a href="#publications">View publications <span aria-hidden="true">↓</span></a>
+        </div>
+        <article class="project">
+          <a class="figure" href="assets/ks_chaotic_prediction.png" aria-label="Enlarge the chaotic flow predictions">
+            <img src="assets/ks_chaotic_prediction.png" width="1772" height="904"
+                 alt="Reference flow alongside predictions and error maps for diffusion maps and radial basis function kernels.">
+          </a>
+          <div>
+            <h3>Long-term prediction of chaotic systems</h3>
+            <p>
+              I use diffusion maps kernel ridge regression (DM-KRR) to predict how a chaotic
+              flow evolves from a set of observations. The kernel adapts to the geometry of the data.
+            </p>
+            <div class="links">
+              <a href="papers/dm-krr-2025.html">Paper details <span aria-hidden="true">→</span></a>
+              <a href="https://arxiv.org/abs/2512.17203">arXiv <span aria-hidden="true">↗</span></a>
             </div>
           </div>
+        </article>
+
+        <article class="project">
+          <a class="figure" href="assets/flutter_boundary_prediction.png" aria-label="Enlarge the flutter boundary plot">
+            <img src="assets/flutter_boundary_prediction.png" width="1426" height="800" loading="lazy"
+                 alt="Analytical and predicted eigenvalues near the flutter boundary.">
+          </a>
+          <div>
+            <h3>Predicting the onset of flutter</h3>
+            <p>
+              When do vibrations in an aircraft structure start to grow? I use a parameterized Koopman
+              model to track how oscillations change with flight conditions and predict the flutter boundary.
+            </p>
+            <div class="links">
+              <a href="https://doi.org/10.2514/1.J065836" aria-label="AIAA Journal paper on flutter dynamics">AIAA Journal <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project">
+          <a class="figure" href="assets/SPOD_modes_MVGPR.png" aria-label="Enlarge the comparison of flow modes">
+            <img src="assets/SPOD_modes_MVGPR.png" width="1874" height="766" loading="lazy"
+                 alt="Dominant modes extracted by spectral proper orthogonal decomposition and multivariate Gaussian process regression.">
+          </a>
+          <div>
+            <h3>Modal analysis of irregularly sampled data</h3>
+            <p>
+              Experiments often capture measurements at uneven time intervals. I use multivariate Gaussian
+              process regression to identify the dominant patterns in a flow from these measurements.
+            </p>
+            <div class="links">
+              <a href="https://doi.org/10.2514/1.J064185" aria-label="AIAA Journal paper on modal analysis">AIAA Journal <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project">
+          <a class="figure" href="assets/uh60_blade_cs.png" aria-label="Enlarge the rotor blade cross-section">
+            <img src="assets/uh60_blade_cs.png" width="1634" height="362" loading="lazy"
+                 alt="Cross-section showing the internal structure of a composite rotor blade.">
+          </a>
+          <div>
+            <h3>Composite rotor blade design</h3>
+            <p>
+              I optimize the internal structure of rotorcraft blades by combining structural and aeroelastic
+              analyses. A cross-section template accounts for manufacturing constraints during the design process.
+            </p>
+            <div class="links">
+              <a href="https://doi.org/10.4050/F-0081-2025-0338">Forum paper <span aria-hidden="true">↗</span></a>
+              <a href="https://www.researchgate.net/publication/393307901_Multi-objective_Optimization_of_Rotorcraft_Blade_Structure_with_Multi-disciplinary_Constraints">ResearchGate <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </article>
+
+        <details>
+          <summary>Numerical methods and spectral analysis</summary>
+          <p>
+            How much can we trust the modes we extract from a finite set of measurements?
+            I study how conditioning, regularization, and sample size affect Koopman spectral analysis.
+            I use residuals and pseudospectra to check the reliability of modes computed with extended
+            dynamic mode decomposition (EDMD) and its kernel variant (KDMD).
+          </p>
+          <p>
+            For large kernel matrices, I study how numerical precision, stable factorizations,
+            and parallel computation across GPUs affect accuracy and speed.
+          </p>
+        </details>
+        <details id="support">
+          <summary>Research support</summary>
+          <p>As a graduate research assistant, I’ve worked on the following funded projects.</p>
+          <ul class="entries">
+            <li>
+              <span class="date">2026–present</span>
+              <div><strong>National Science Foundation</strong>
+                <p>Leveraging Geometric Structure in Learning Dynamical Systems</p>
+              </div>
+            </li>
+            <li>
+              <span class="date">2024–2025</span>
+              <div><strong>U.S. Army through the Vertical Lift Research Center of Excellence</strong>
+                <p>Structural design and aeroelastic optimization of composite rotor blades</p>
+              </div>
+            </li>
+            <li>
+              <span class="date">2022–2023</span>
+              <div><strong>U.S. Army STTR Phase I</strong>
+                <p>Rapid aeroservoelastic design of morphing unmanned aerial systems</p>
+              </div>
+            </li>
+          </ul>
+        </details>
+      </section>
+
+      <section id="publications" class="section" aria-labelledby="publications-title">
+        <div class="section-heading">
+          <h2 id="publications-title">Publications</h2>
+          <a href="https://scholar.google.com/citations?user=eOgOXM0AAAAJ&amp;hl=en">Google Scholar <span aria-hidden="true">↗</span></a>
         </div>
 
-        <!-- Profile card -->
-        <aside class="rounded-2xl border border-slate-200 p-6">
-          <div class="flex items-center gap-4">
-            <!-- Optional: add a photo at /assets/profile.jpg and uncomment the img tag -->
-            <!-- <img src="assets/profile.jpg" alt="Profile photo" class="h-14 w-14 rounded-full object-cover border border-slate-200" /> -->
-            <img src="assets/me_.jpeg"
-             alt="Jiwoo Song headshot"
-             class="h-28 w-28 rounded-full object-cover border border-slate-200 shadow-sm">
+        <h3>Journal articles</h3>
+        <ul class="entries">
+          <li>
+            <span class="date">2026</span>
             <div>
-              <p class="font-semibold leading-5">Jiwoo Song</p>
-              <p class="text-sm text-slate-600">PhD Candidate (Dynamical Systems/ Reduced Order Modeling / ML)</p>
+              <a href="https://doi.org/10.1016/j.jcp.2026.115675">Learning solution operator of dynamical systems with diffusion maps kernel ridge regression</a>
+              <p><strong>Jiwoo Song</strong>, Daning Huang, and John Harlim · <em>Journal of Computational Physics</em> (accepted)</p>
+              <div class="links">
+                <a href="papers/dm-krr-2025.html">Details</a>
+                <a href="https://arxiv.org/abs/2512.17203">arXiv:2512.17203</a>
+                <a href="https://arxiv.org/pdf/2512.17203">PDF</a>
+                <a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=eOgOXM0AAAAJ&amp;citation_for_view=eOgOXM0AAAAJ:YsMSGLbcyi4C">Scholar</a>
+              </div>
             </div>
-          </div>
+          </li>
+          <li>
+            <span class="date">2026</span>
+            <div>
+              <a href="https://doi.org/10.2514/1.J065836">Toward the Global Description of Supercritical Flutter Dynamics via Koopman Theory</a>
+              <p><strong>Jiwoo Song</strong> and Daning Huang · <em>AIAA Journal</em></p>
+            </div>
+          </li>
+          <li>
+            <span class="date">2025</span>
+            <div>
+              <a href="https://doi.org/10.2514/1.J064185">Modal Analysis of Spatiotemporal Data via Multivariate Gaussian Process Regression</a>
+              <p><strong>Jiwoo Song</strong> and Daning Huang · <em>AIAA Journal</em></p>
+            </div>
+          </li>
+        </ul>
 
-          <dl class="mt-6 space-y-3 text-sm">
-            <div class="flex justify-between gap-4">
-              <dt class="text-slate-500">Affiliation</dt>
-              <dd class="text-slate-700 text-right">The Pennsylvania State University</dd>
+        <h3>Conference papers and proceedings</h3>
+        <ul class="entries">
+          <li>
+            <span class="date">2025</span>
+            <div>
+              <a href="https://doi.org/10.4050/F-0081-2025-0338">Multi-objective Optimization of Rotorcraft Blade Structure with Multi-disciplinary Constraints</a>
+              <p><strong>Jiwoo Song</strong>, R. Haehnel, D. Huang, J. Zhang, and E. Smith · <em>Vertical Flight Society Forum</em></p>
             </div>
-            <div class="flex justify-between gap-4">
-              <dt class="text-slate-500">Interests</dt>
-              <dd class="text-slate-700 text-right">Koopman • Kernels • Numerics</dd>
+          </li>
+          <li>
+            <span class="date">2024</span>
+            <div>
+              <a href="https://doi.org/10.2514/6.2024-2266">Parametrized Global Linearization Models for Flutter Prediction</a>
+              <p><strong>Jiwoo Song</strong>, Yin Yu, and Daning Huang · <em>AIAA SciTech Forum</em></p>
             </div>
-            <div class="flex justify-between gap-4">
-              <dt class="text-slate-500">Location</dt>
-              <dd class="text-slate-700 text-right">University Park, PA USA</dd>
+          </li>
+          <li>
+            <span class="date">2023</span>
+            <div>
+              <a href="https://doi.org/10.2514/6.2023-4350">Modal Analysis of Spatiotemporal Data via Multi-fidelity Multi-variate Gaussian Processes</a>
+              <p><strong>Jiwoo Song</strong> and Daning Huang · <em>AIAA Aviation Forum</em></p>
             </div>
-          </dl>
-        </aside>
+          </li>
+        </ul>
+      </section>
+
+      <section id="teaching" class="section" aria-labelledby="teaching-title">
+        <div class="section-heading">
+          <h2 id="teaching-title">Teaching &amp; mentorship</h2>
+          <a href="notes/">Research notes <span aria-hidden="true">→</span></a>
+        </div>
+        <ul class="entries">
+          <li>
+            <span class="date">2023</span>
+            <div><h3>Advanced Aerospace Structures (AERSP&nbsp;470)</h3>
+              <p>As a teaching assistant at Penn State, I helped students analyze composite structures and apply structural mechanics to rotorcraft design.</p>
+            </div>
+          </li>
+          <li>
+            <span class="date">2022</span>
+            <div><h3>Aerospace Analysis (AERSP&nbsp;313)</h3>
+              <p>As a teaching assistant at Penn State, I led recitations, held office hours, and gave feedback on engineering mathematics assignments.</p>
+            </div>
+          </li>
+          <li>
+            <span class="date">2022</span>
+            <div><h3>Mechanics and electromagnetism</h3>
+              <p>I tutored international students remotely through Telepossible, focusing on how to solve applied physics problems.</p>
+            </div>
+          </li>
+          <li>
+            <span class="date">2021–2022</span>
+            <div><h3>Engineering tutoring and mentorship</h3>
+              <p>I mentored junior aerospace engineering students and led weekly problem-solving sessions through Sigma Gamma Tau.</p>
+            </div>
+          </li>
+          <li>
+            <span class="date">2020</span>
+            <div><h3>Mathematics tutoring</h3>
+              <p>At Penn State Learning, I tutored undergraduates in calculus and analytic geometry with examples from engineering.</p>
+            </div>
+          </li>
+        </ul>
+      </section>
+
+      <section id="beyond" class="section">
+        <h2>Beyond research</h2>
+        <p>I like to unwind with a game of tennis or a guitar in hand. I play rock on electric guitar and quieter songs on acoustic.</p>
+      </section>
+    </div>
+
+    <section id="contact" class="section">
+      <div class="wrap">
+        <h2>Contact</h2>
+        <p>I’m happy to discuss research, talks, and collaborations, especially on operator learning, kernel methods, and spectral analysis.</p>
+        <div class="links">
+          <a href="mailto:jzs6565@psu.edu">jzs6565@psu.edu</a>
+          <a href="https://scholar.google.com/citations?user=eOgOXM0AAAAJ&amp;hl=en">Google Scholar <span aria-hidden="true">↗</span></a>
+          <a href="https://github.com/jws625">GitHub <span aria-hidden="true">↗</span></a>
+          <a href="https://www.linkedin.com/in/jiwoo-song-47367b1a2/">LinkedIn <span aria-hidden="true">↗</span></a>
+        </div>
+        <p class="location">The Pennsylvania State University · University Park, PA, USA</p>
       </div>
     </section>
-
-    <!-- About -->
-    <section id="about" class="py-12 border-t border-slate-200">
-      <h2 class="text-2xl font-semibold tracking-tight">About</h2>
-      <div class="mt-5 grid md:grid-cols-2 gap-8">
-        <p class="text-slate-700 leading-8">
-          My work sits at the intersection of <span class="font-medium">mathematical analysis</span> and
-          <span class="font-medium">numerical computation</span> for data-driven dynamical systems.
-          I’m especially interested in reliable spectral information—when it exists—and diagnostics
-          (like residuals and pseudospectra) when it doesn’t.
-        </p>
-        <p class="text-slate-700 leading-8">
-          Practically, I build and test algorithms for kernel-based operator approximation and
-          study failure modes: conditioning, regularization, finite-data effects, and stability of eigendecompositions.
-          I like methods that are both <span class="font-medium">principled</span> and <span class="font-medium">useful</span>.
-        </p>
-      </div>
-
-      <div class="mt-8 flex flex-wrap gap-2">
-        <span class="px-3 py-1 text-xs rounded-full bg-slate-100 text-slate-700 border border-slate-200">Koopman operator</span>
-        <span class="px-3 py-1 text-xs rounded-full bg-slate-100 text-slate-700 border border-slate-200">Kernel methods</span>
-        <span class="px-3 py-1 text-xs rounded-full bg-slate-100 text-slate-700 border border-slate-200">Diffusion maps</span>
-        <span class="px-3 py-1 text-xs rounded-full bg-slate-100 text-slate-700 border border-slate-200">EDMD / KDMD</span>
-        <span class="px-3 py-1 text-xs rounded-full bg-slate-100 text-slate-700 border border-slate-200">Pseudospectra</span>
-        <span class="px-3 py-1 text-xs rounded-full bg-slate-100 text-slate-700 border border-slate-200">Stable linear algebra</span>
-        <span class="px-3 py-1 text-xs rounded-full bg-slate-100 text-slate-700 border border-slate-200">Scientific ML</span>
-      </div>
-    </section>
-
-    <!-- Research -->
-    <section id="research" class="py-12 border-t border-slate-200">
-      <!-- <div class="flex items-end justify-between gap-6 flex-wrap">
-        <h2 class="text-2xl font-semibold tracking-tight">Research highlights</h2>
-        <p class="text-sm text-slate-500">Short, scannable summaries + links</p>
-      </div> -->
-
-      <div class="mt-8 grid lg:grid-cols-2 gap-6">
-
-        <article class="rounded-2xl border border-slate-200 p-6 hover:bg-slate-50 transition">
-          <div class="flex items-start justify-between gap-4">
-            <h3 class="font-semibold text-lg">Learning solution operator for complex nonlinear systems</h3>
-            <span class="text-xs text-slate-500">Prediction</span>
-          </div>
-
-          <figure class="mt-4">
-            <img src="assets/ks_chaotic_prediction.png"
-                alt="Long-term prediction of manifold/chaotic systems using diffusion maps kernel ridge regression (DM-KRR)"
-                class="rounded-xl border border-slate-200 shadow-sm w-full object-cover">
-            <figcaption class="mt-2 text-sm text-slate-500">
-              Stable long-horizon prediction using diffusion maps kernel ridge regression.
-            </figcaption>
-          </figure>
-
-          <p class="mt-3 text-slate-700 leading-7">
-            A simple kernel ridge regression based model provides stable long-term prediction using diffusion maps kernel.
-            Building practical acceleration for large kernel matrices: careful precision choices,
-            multi-GPU parallelism, and stable factorizations/solves.
-          </p>
-          <div class="mt-4 flex flex-wrap gap-3 text-sm">
-            <a class="underline text-slate-700 hover:text-slate-900" href="https://github.com/jws625" target="_blank" rel="noreferrer">GitHub</a>
-            <a class="underline text-slate-700 hover:text-slate-900" href="https://arxiv.org/abs/2512.17203" target="_blank" rel="noreferrer">Paper</a>
-          </div>
-        </article>
-
-        <article class="rounded-2xl border border-slate-200 p-6 hover:bg-slate-50 transition">
-          <div class="flex items-start justify-between gap-4">
-            <h3 class="font-semibold text-lg">Global perspective of supercritical bifurcation system</h3>
-            <span class="text-xs text-slate-500">Modal Analysis</span>
-          </div>
-          <figure class="mt-4">
-            <img src="assets/flutter_boundary_prediction.png"
-                alt="A parameterized Koopman model can accurately predict the flutter boundary"
-                class="rounded-xl border border-slate-200 shadow-sm w-full object-cover">
-            <figcaption class="mt-2 text-sm text-slate-500">
-              A parameterized Koopman model can accurately predict the flutter boundary.
-            </figcaption>
-          </figure>
-          <p class="mt-3 text-slate-700 leading-7">
-            A parameterized Koopman model can provide accurate flutter boundary prediction by extending classical Koopman bilinear form.
-          </p>
-          <div class="mt-4 flex flex-wrap gap-3 text-sm">
-            <a class="underline text-slate-700 hover:text-slate-900" href="https://arc.aiaa.org/doi/abs/10.2514/1.J065836" target="_blank" rel="noreferrer">Paper</a>
-          </div>
-        </article>
-
-        <article class="rounded-2xl border border-slate-200 p-6 hover:bg-slate-50 transition">
-          <div class="flex items-start justify-between gap-4">
-            <h3 class="font-semibold text-lg">Modal analysis using Gaussian process regression</h3>
-            <span class="text-xs text-slate-500">Modal Analysis</span>
-          </div>
-          <figure class="mt-4">
-            <img src="assets/SPOD_modes_MVGPR.png"
-                alt="Multi-variate Gaussian process regression to extract modal information of temporally irregular data"
-                class="rounded-xl border border-slate-200 shadow-sm w-full object-cover">
-            <figcaption class="mt-2 text-sm text-slate-500">
-              Identified modes from temporally irregular data
-            </figcaption>
-          </figure>
-          <p class="mt-3 text-slate-700 leading-7">
-            Multi-variate Gaussian process regression to extract modal information of temporally irregular data
-          </p>
-          <div class="mt-4 flex flex-wrap gap-3 text-sm">
-            <a class="underline text-slate-700 hover:text-slate-900" href="https://arc.aiaa.org/doi/abs/10.2514/1.J065836" target="_blank" rel="noreferrer">Paper</a>
-          </div>
-        </article>
-
-        <article class="rounded-2xl border border-slate-200 p-6 hover:bg-slate-50 transition">
-          <div class="flex items-start justify-between gap-4">
-            <h3 class="font-semibold text-lg">Multi-objective design optimization for composite rotorcraft blades</h3>
-            <span class="text-xs text-slate-500">Design Optimization</span>
-          </div>
-          <figure class="mt-4">
-            <img src="assets/uh60_blade_cs.png"
-                alt="Manfufacturable blade cross-section (design template)"
-                class="rounded-xl border border-slate-200 shadow-sm w-full object-cover">
-            <figcaption class="mt-2 text-sm text-slate-500">
-              Manfufacturable blade cross-section (design template)
-            </figcaption>
-          </figure>
-          <p class="mt-3 text-slate-700 leading-7">
-            A new manfufacturable design template has been developed for manufacture-aware blade optimization.
-          </p>
-          <div class="mt-4 flex flex-wrap gap-3 text-sm">
-            <a class="underline text-slate-700 hover:text-slate-900" href="https://www.researchgate.net/profile/Jiwoo-Song-5/publication/393307901_Multi-objective_Optimization_of_Rotorcraft_Blade_Structure_with_Multi-disciplinary_Constraints/links/697d021612f837212a16641b/Multi-objective-Optimization-of-Rotorcraft-Blade-Structure-with-Multi-disciplinary-Constraints.pdf" target="_blank" rel="noreferrer">Paper</a>
-          </div>
-        </article>
-      </div>
-
-      <div class="mt-10 rounded-2xl border border-slate-200 p-6 bg-slate-50">
-        <p class="text-slate-700 leading-7">
-          <span class="font-semibold">Open to collaboration:</span>
-          operator learning, spectral diagnostics, kernel methods for dynamics, and robust numerical workflows.
-          If you’re working on adjacent problems, I’d love to chat.
-        </p>
-      </div>
-    </section>
-
-    <!-- Publications -->
-    <section id="publications" class="py-12 border-t border-slate-200">
-      <div class="flex items-end justify-between gap-6 flex-wrap">
-        <h2 class="text-2xl font-semibold tracking-tight">Publications</h2>
-        <a class="text-sm text-slate-600 underline hover:text-slate-900"
-           href="https://scholar.google.com/citations?user=eOgOXM0AAAAJ&hl=en"
-           target="_blank" rel="noreferrer">
-          Google Scholar ↗
-        </a>
-      </div>
-    
-      <!-- Journal -->
-      <div class="mt-8">
-        <h3 class="text-lg font-semibold">Journal Articles</h3>
-        <div class="mt-4 space-y-4">
-    
-          <div class="rounded-2xl border border-slate-200 p-6">
-            <p class="text-slate-800 leading-7">
-              <span class="font-semibold">Jiwoo Song</span>, D. Huang.
-              <em>Modal Analysis of Spatiotemporal Data via Multivariate Gaussian Process Regression.</em>
-              <span class="text-slate-600">AIAA Journal</span>, 2025.
-            </p>
-            <div class="mt-2 flex flex-wrap gap-3 text-sm">
-              <a class="underline text-slate-700 hover:text-slate-900"
-                 href="https://scholar.google.com/citations?user=eOgOXM0AAAAJ&hl=en"
-                 target="_blank" rel="noreferrer">Scholar</a>
-            </div>
-          </div>
-    
-          <div class="rounded-2xl border border-slate-200 p-6">
-            <p class="text-slate-800 leading-7">
-              <span class="font-semibold">Jiwoo Song</span>, D. Huang.
-              <em>Toward the Global Description of Supercritical Flutter Dynamics via Koopman Theory.</em>
-              <span class="text-slate-600">AIAA Journal</span>, 2026.
-            </p>
-            <div class="mt-2 flex flex-wrap gap-3 text-sm">
-              <a class="underline text-slate-700 hover:text-slate-900"
-                 href="https://scholar.google.com/citations?user=eOgOXM0AAAAJ&hl=en"
-                 target="_blank" rel="noreferrer">Scholar</a>
-            </div>
-          </div>
-    
-          <div class="rounded-2xl border border-slate-200 p-6">
-            <p class="text-slate-800 leading-7">
-              <span class="font-semibold">Jiwoo Song</span>, Daning Huang, and John Harlim.
-              <em>Learning solution operator of dynamical systems with diffusion maps kernel ridge regression.</em>
-              <span class="text-slate-600">Journal of Computational Physics</span>, accepted, 2026. <span class="text-slate-600">arXiv:2512.17203</span>.
-            </p>
-
-            <div class="mt-2 flex flex-wrap gap-3 text-sm">
-              <a class="underline text-slate-700 hover:text-slate-900"
-                href="papers/dm-krr-2025.html">Details</a>
-
-              <a class="underline text-slate-700 hover:text-slate-900"
-                href="https://arxiv.org/abs/2512.17203"
-                target="_blank" rel="noreferrer">arXiv</a>
-
-              <a class="underline text-slate-700 hover:text-slate-900"
-                href="https://arxiv.org/pdf/2512.17203"
-                target="_blank" rel="noreferrer">PDF</a>
-
-              <a class="underline text-slate-700 hover:text-slate-900"
-                href="https://scholar.google.com/citations?view_op=view_citation&hl=en&user=eOgOXM0AAAAJ&citation_for_view=eOgOXM0AAAAJ:IjCSPb-OGe4C"
-                target="_blank" rel="noreferrer">Scholar</a>
-            </div>
-          </div>
-    
-        </div>
-      </div>
-    
-    
-      <!-- Conference / Proceedings -->
-      <div class="mt-10">
-        <h3 class="text-lg font-semibold">Conference Papers & Proceedings</h3>
-        <div class="mt-4 space-y-4">
-    
-          <div class="rounded-2xl border border-slate-200 p-6">
-            <p class="text-slate-800 leading-7">
-              <span class="font-semibold">Jiwoo Song</span>, Y. Yu, D. Huang.
-              <em>Parameterized Global Linearization Models for Flutter Prediction.</em>
-              <span class="text-slate-600">AIAA SciTech Forum</span>, 2024.
-            </p>
-            <div class="mt-2 flex flex-wrap gap-3 text-sm">
-              <a class="underline text-slate-700 hover:text-slate-900"
-                 href="https://scholar.google.com/citations?user=eOgOXM0AAAAJ&hl=en"
-                 target="_blank" rel="noreferrer">Scholar</a>
-            </div>
-          </div>
-    
-          <div class="rounded-2xl border border-slate-200 p-6">
-            <p class="text-slate-800 leading-7">
-              <span class="font-semibold">Jiwoo Song</span>, D. Huang.
-              <em>Modal Analysis of Spatiotemporal Data via Multi-fidelity Multi-variate Gaussian Processes.</em>
-              <span class="text-slate-600">AIAA Aviation Forum</span>, 2023.
-            </p>
-            <div class="mt-2 flex flex-wrap gap-3 text-sm">
-              <a class="underline text-slate-700 hover:text-slate-900"
-                 href="https://scholar.google.com/citations?user=eOgOXM0AAAAJ&hl=en"
-                 target="_blank" rel="noreferrer">Scholar</a>
-            </div>
-          </div>
-    
-          <div class="rounded-2xl border border-slate-200 p-6">
-            <p class="text-slate-800 leading-7">
-              <span class="font-semibold">Jiwoo Song</span>, R. Haehnel, D. Huang, J. Zhang, E. Smith.
-              <em>Multi-objective Optimization of Rotorcraft Blade Structure with Multi-disciplinary Constraints.</em>
-              <span class="text-slate-600">Vertical Flight Society Forum (Proceedings)</span>, 2025.
-            </p>
-            <div class="mt-2 flex flex-wrap gap-3 text-sm">
-              <a class="underline text-slate-700 hover:text-slate-900"
-                 href="https://scholar.google.com/citations?user=eOgOXM0AAAAJ&hl=en"
-                 target="_blank" rel="noreferrer">Scholar</a>
-            </div>
-          </div>
-    
-        </div>
-      </div>
-    </section>
-
-    <!-- Research Support -->
-    <section id="support" class="py-12 border-t border-slate-200">
-      <h2 class="text-2xl font-semibold tracking-tight">Research Support</h2>
-    
-      <div class="mt-6 space-y-6">
-    
-        <div class="rounded-2xl border border-slate-200 p-6">
-          <p class="font-semibold">National Science Foundation (NSF)</p>
-          <p class="text-slate-700 mt-2 leading-7">
-            Research supported through NSF-funded project:
-            <em>“Leveraging Geometric Structure in Learning Dynamical Systems”</em> (2026–Present).
-          </p>
-          <p class="mt-2 text-slate-700">
-            Role: Graduate Research Assistant.
-          </p>
-        </div>
-    
-        <div class="rounded-2xl border border-slate-200 p-6">
-          <p class="font-semibold">U.S. Army via Vertical Lift Research Center of Excellence</p>
-          <p class="text-slate-700 mt-2 leading-7">
-            Supported research on composite blade structural design and aeroelastic optimization (2024–2025).
-          </p>
-          <p class="mt-2 text-slate-700">
-            Role: Graduate Research Assistant.
-          </p>
-        </div>
-    
-        <div class="rounded-2xl border border-slate-200 p-6">
-          <p class="font-semibold">U.S. Army STTR Phase I Project</p>
-          <p class="text-slate-700 mt-2 leading-7">
-            Participated in research on rapid aeroservoelastic design frameworks for morphing unmanned aerial systems (2022–2023).
-          </p>
-          <p class="mt-2 text-slate-700">
-            Role: Graduate Research Assistant.
-          </p>
-        </div>
-    
-      </div>
-    </section>
-
-    <!-- Teaching -->
-    <section id="teaching" class="py-12 border-t border-slate-200">
-      <h2 class="text-2xl font-semibold tracking-tight">Teaching & Mentorship</h2>
-    
-      <div class="mt-8 space-y-8">
-    
-        <!-- Advanced Aerospace Structures -->
-        <div class="rounded-2xl border border-slate-200 p-6">
-          <h3 class="font-semibold text-lg">Advanced Aerospace Structures (AERSP 470)</h3>
-          <p class="text-slate-600 mt-1">Teaching Assistant · Penn State University · 2023</p>
-          <ul class="mt-3 list-disc pl-5 text-slate-700 leading-7 space-y-1">
-            <li>Assisted in graduate-level instruction on structural mechanics and composite materials.</li>
-            <li>Supported students with design and analysis of aerospace structures.</li>
-            <li>Facilitated applied discussions connecting theory to rotorcraft applications.</li>
-          </ul>
-        </div>
-
-        <!-- Aerospace Analysis -->
-        <div class="rounded-2xl border border-slate-200 p-6">
-          <h3 class="font-semibold text-lg">Aerospace Analysis (AERSP 313)</h3>
-          <p class="text-slate-600 mt-1">Teaching Assistant · Penn State University · 2022</p>
-          <ul class="mt-3 list-disc pl-5 text-slate-700 leading-7 space-y-1">
-            <li>Assisted instruction in undergraduate aerospace engineering mathematics.</li>
-            <li>Led recitation sessions and supported problem-solving discussions.</li>
-            <li>Held office hours and provided structured feedback on assignments.</li>
-          </ul>
-        </div>
-    
-        <!-- Math Tutoring -->
-        <div class="rounded-2xl border border-slate-200 p-6">
-          <h3 class="font-semibold text-lg">Mathematics Tutor</h3>
-          <p class="text-slate-600 mt-1">Penn State Learning · 2020</p>
-          <ul class="mt-3 list-disc pl-5 text-slate-700 leading-7 space-y-1">
-            <li>Tutored undergraduate students in calculus and analytic geometry.</li>
-            <li>Emphasized conceptual understanding alongside engineering applications.</li>
-          </ul>
-        </div>
-    
-        <!-- Physics Tutor -->
-        <div class="rounded-2xl border border-slate-200 p-6">
-          <h3 class="font-semibold text-lg">Mechanics & Electromagnetism Tutor</h3>
-          <p class="text-slate-600 mt-1">Telepossible · 2022 (Remote)</p>
-          <ul class="mt-3 list-disc pl-5 text-slate-700 leading-7 space-y-1">
-            <li>Provided structured tutoring sessions in classical mechanics and E&M.</li>
-            <li>Supported international students in applied physics problem-solving.</li>
-          </ul>
-        </div>
-    
-        <!-- Mentorship -->
-        <div class="rounded-2xl border border-slate-200 p-6">
-          <h3 class="font-semibold text-lg">Engineering Tutoring & Mentorship</h3>
-          <p class="text-slate-600 mt-1">Sigma Gamma Tau (SGT) · 2021–2022</p>
-          <ul class="mt-3 list-disc pl-5 text-slate-700 leading-7 space-y-1">
-            <li>Mentored junior aerospace engineering students in coursework and project work.</li>
-            <li>Led weekly problem-solving sessions and review workshops.</li>
-          </ul>
-        </div>
-    
-      </div>
-    </section>
-    <section id="beyond" class="py-12 border-t border-slate-200">
-      <h2 class="text-2xl font-semibold tracking-tight">Beyond Research</h2>
-
-      <div class="mt-6 grid sm:grid-cols-2 gap-6">
-        <div class="rounded-2xl border border-slate-200 p-6">
-          <h3 class="font-semibold">🎸 Guitar</h3>
-          <p class="mt-2 text-slate-700 leading-7">
-            I enjoy playing electric & acoustic guitar and playing rock or relaxing music.
-          </p>
-        </div>
-
-        <div class="rounded-2xl border border-slate-200 p-6">
-          <h3 class="font-semibold">🎾 Tennis</h3>
-          <p class="mt-2 text-slate-700 leading-7">
-            Recreational player, a great reset from long hours of research.
-          </p>
-        </div>
-      </div>
-    </section>
-
-    <!-- Contact -->
-    <section id="contact" class="py-12 border-t border-slate-200">
-      <h2 class="text-2xl font-semibold tracking-tight">Contact</h2>
-      <p class="mt-3 text-slate-700 leading-8">
-        The best way to reach me is email. I’m happy to talk about collaboration, research questions, or talks.
-      </p>
-
-      <div class="mt-6 grid md:grid-cols-3 gap-6">
-        <div class="rounded-2xl border border-slate-200 p-6">
-          <p class="text-sm text-slate-500">Email</p>
-          <p class="mt-2 font-medium">jzs6565@psu.edu</p>
-        </div>
-
-        <div class="rounded-2xl border border-slate-200 p-6">
-          <p class="text-sm text-slate-500">GitHub</p>
-          <a class="mt-2 inline-block font-medium underline text-slate-800 hover:text-slate-900"
-             href="https://github.com/jws625" target="_blank" rel="noreferrer">github.com/jws625</a>
-          <p class="mt-2 text-sm text-slate-600">Projects & code.</p>
-        </div>
-
-        <div class="rounded-2xl border border-slate-200 p-6">
-          <p class="text-sm text-slate-500">Scholar</p>
-          <a class="mt-2 inline-block font-medium underline text-slate-800 hover:text-slate-900"
-             href="#" target="_blank" rel="noreferrer">Google Scholar profile</a>
-          <p class="mt-2 text-sm text-slate-600">Publications & citations.</p>
-        </div>
-      </div>
-    </section>
-
-    <!-- Footer -->
-    <footer class="py-10 border-t border-slate-200 text-sm text-slate-500 flex flex-col sm:flex-row gap-2 sm:justify-between">
-      <p>© <span id="year"></span> Jiwoo Song</p>
-      <p>Built with GitHub Pages • Simple HTML</p>
-    </footer>
   </main>
 
-  <script>
-    document.getElementById("year").textContent = new Date().getFullYear();
-  </script>
+  <footer class="wrap">
+    <span>© <span id="year"></span> Jiwoo Song</span>
+    <a href="#top">Back to top <span aria-hidden="true">↑</span></a>
+  </footer>
 </body>
 </html>

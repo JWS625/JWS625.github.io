@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 500" preserveAspectRatio="none" fill="none">
+  <defs>
+    <linearGradient id="ink">
+      <stop offset=".27" stop-color="#5e93cb" stop-opacity="0"/>
+      <stop offset=".44" stop-color="#5e93cb" stop-opacity=".43"/>
+      <stop offset="1" stop-color="#5e93cb" stop-opacity=".3"/>
+    </linearGradient>
+    <path id="line" d="M0 286C190 288 230 104 379 104S610 387 850 198"/>
+    <g id="fan">
+      <use href="#line"/>
+      <use href="#line" transform="translate(0 18) scale(1 .955)"/>
+      <use href="#line" transform="translate(0 36) scale(1 .91)"/>
+      <use href="#line" transform="translate(0 54) scale(1 .865)"/>
+      <use href="#line" transform="translate(0 72) scale(1 .82)"/>
+      <use href="#line" transform="translate(0 90) scale(1 .775)"/>
+      <use href="#line" transform="translate(0 108) scale(1 .73)"/>
+      <use href="#line" transform="translate(0 126) scale(1 .685)"/>
+      <use href="#line" transform="translate(0 144) scale(1 .64)"/>
+      <use href="#line" transform="translate(0 162) scale(1 .595)"/>
+      <use href="#line" transform="translate(0 180) scale(1 .55)"/>
+      <use href="#line" transform="translate(0 198) scale(1 .505)"/>
+      <use href="#line" transform="translate(0 216) scale(1 .46)"/>
+      <use href="#line" transform="translate(0 234) scale(1 .415)"/>
+      <use href="#line" transform="translate(0 252) scale(1 .37)"/>
+    </g>
+  </defs>
+  <g stroke="url(#ink)" stroke-width="1">
+    <use href="#fan" transform="translate(0 -29)"/>
+    <use href="#fan" transform="translate(0 530) scale(1 -1)"/>
+  </g>
+</svg>

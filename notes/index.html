@@ -1,51 +1,36 @@
-<!doctype html>
-<html>
+<!DOCTYPE html>
+<html lang="en">
 <head>
   <meta charset="utf-8">
-  <title>Research Notes | Jiwoo Song</title>
-  <script src="https://cdn.tailwindcss.com"></script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Research notes | Jiwoo Song</title>
+  <link rel="stylesheet" href="../assets/site.css">
+  <link rel="icon" href="../assets/mark.svg" type="image/svg+xml">
 </head>
-
-<body class="bg-white text-slate-900">
-<div class="max-w-4xl mx-auto px-6 py-16">
-
-<h1 class="text-4xl font-semibold">Research Notes</h1>
-<p class="mt-4 text-slate-700 leading-8">
-Notes on applied math used for learning dynamical system, modal analysis, and other useful tools
-</p>
-
-<div class="mt-10 space-y-4">
-
-<a href="modal_analysis/" class="block p-6 border rounded-2xl hover:bg-slate-50">
-  <h2 class="text-xl font-semibold">Modal Analysis</h3>
-  <p class="mt-2 text-slate-600">
-    Formulation, numerical conditioning, and spectral interpretation.
-  </p>
-</a>
-
-<a href="nonlinear_stability/" class="block p-6 border rounded-2xl hover:bg-slate-50">
-  <h2 class="text-xl font-semibold">Nonlinear Stability</h3>
-  <p class="mt-2 text-slate-600">
-    Formulation, numerical conditioning, and spectral interpretation.
-  </p>
-</a>
-
-<a href="structural_dynamics/" class="block p-6 border rounded-2xl hover:bg-slate-50">
-  <h2 class="text-xl font-semibold">Structural Dynamics</h2>
-  <p class="text-slate-600 mt-2">
-  Typical section model and structural–aerodynamic coupling.
-  </p>
-</a>
-
-<a href="aeroelasticity/" class="block p-6 border rounded-2xl hover:bg-slate-50">
-  <h2 class="text-xl font-semibold">Aeroelasticity</h2>
-  <p class="text-slate-600 mt-2">
-  Typical section model and structural–aerodynamic coupling.
-  </p>
-</a>
-
-</div>
-
-</div>
+<body>
+  <main class="wrap reading">
+    <a class="brand" href="../index.html"><img src="../assets/mark.svg" width="44" height="34" alt="">Jiwoo Song</a>
+    <nav aria-label="Breadcrumb"><a href="../index.html">← Home</a></nav>
+    <h1>Research notes</h1>
+    <p>These are my working notes on applied mathematics and aerospace engineering. The modal analysis series has four short entries. The other topics are outlines.</p>
+    <ul class="topics">
+      <li>
+        <a href="modal_analysis/index.html">Modal analysis →</a>
+        <p>Dynamic mode decomposition, Koopman operator theory, and extended DMD.</p>
+      </li>
+      <li>
+        <a href="aeroelasticity/index.html">Aeroelasticity →</a>
+        <p>Structural motion, aerodynamic forces, and the onset of flutter.</p>
+      </li>
+      <li>
+        <a href="nonlinear_stability/index.html">Nonlinear stability →</a>
+        <p>How a dynamical system responds to a small disturbance.</p>
+      </li>
+      <li>
+        <a href="structural_dynamics/index.html">Structural dynamics →</a>
+        <p>Using snapshots of motion to study the dynamics of a structure.</p>
+      </li>
+    </ul>
+  </main>
 </body>
 </html>

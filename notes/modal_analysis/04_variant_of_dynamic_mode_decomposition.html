@@ -1,58 +1,28 @@
-<!doctype html>
-<html>
+<!DOCTYPE html>
+<html lang="en">
 <head>
-<meta charset="utf-8">
-<title>Variant of Dynamic Mode Decomposition | Research Notes</title>
-<script src="https://cdn.tailwindcss.com"></script>
-<script src="../../assets/mathjax-config.js"></script>
-<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js"></script>
-
-
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Variants of dynamic mode decomposition | Modal analysis</title>
+  <link rel="stylesheet" href="../../assets/site.css">
+  <link rel="icon" href="../../assets/mark.svg" type="image/svg+xml">
 </head>
-
-<body class="bg-white text-slate-900">
-<div class="max-w-4xl mx-auto px-6 py-16">
-
-<a href="index.html" class="text-sm text-slate-500 hover:text-black">
-← Back to DMD
-</a>
-
-<h1 class="text-3xl font-semibold mt-6">
-Extended DMD
-</h1>
-
-<p class="mt-6 leading-8">
-Given dictionary functions $\{\psi_i(x)\}$, EDMD constructs
-the finite-dimensional approximation:
-</p>
-
-<div class="bg-slate-50 p-4 rounded-xl mt-4">
-$$
-K = G^{-1} A
-$$
-</div>
-
-<p class="mt-6 leading-8">
-where $G$ and $A$ are empirical Gram matrices.
-</p>
-
-</div>
-
-<div class="mt-16 flex justify-between items-center text-sm">
-
-  <div class="mt-16 pt-8 border-t border-slate-200">
-  <div class="flex justify-between items-center max-w-2xl mx-auto text-sm">
-    <a href="03_koopman_operator_theory_and_extended_dynamics_mode_decomposition.html"
-       class="px-4 py-2 rounded-lg border border-slate-300 hover:bg-slate-50">
-       ← Previous
-    </a>
-
-    <!-- <a href="03_Koopman_theory.html"
-       class="px-4 py-2 rounded-lg border border-slate-300 hover:bg-slate-50">
-       Next →
-    </a> -->
-  </div>
-</div>
-</div>
+<body>
+  <main class="wrap reading">
+    <nav aria-label="Breadcrumb">
+      <a href="../../index.html">Jiwoo Song</a> / <a href="../index.html">Research notes</a> / <a href="index.html">Modal analysis</a>
+    </nav>
+    <h1>4. Variants of dynamic mode decomposition</h1>
+    <p>One way to compare DMD variants is to ask how each represents a snapshot.</p>
+    <ul>
+      <li><a href="https://arxiv.org/abs/1312.0041">Standard DMD</a> works directly with the measured state.</li>
+      <li><a href="https://arxiv.org/abs/1408.4408">Extended DMD</a> evaluates a dictionary of functions on each state.</li>
+      <li><a href="https://arxiv.org/abs/1411.2260">Kernel DMD</a> uses a kernel to compute inner products in a feature space without evaluating each feature explicitly.</li>
+    </ul>
+    <nav class="pager" aria-label="Series">
+      <a rel="prev" href="03_koopman_operator_theory_and_extended_dynamics_mode_decomposition.html">← Extended DMD</a>
+      <a href="index.html">All modal analysis notes</a>
+    </nav>
+  </main>
 </body>
 </html>

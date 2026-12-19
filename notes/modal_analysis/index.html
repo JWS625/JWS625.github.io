@@ -1,57 +1,23 @@
-<!doctype html>
-<html>
+<!DOCTYPE html>
+<html lang="en">
 <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width,initial-scale=1">
-    <title>Modal Analysis | Research Notes</title>
-    <script src="https://cdn.tailwindcss.com"></script>
-    <script src="../../assets/mathjax-config.js"></script>
-    <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js"></script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Modal analysis | Research notes</title>
+  <link rel="stylesheet" href="../../assets/site.css">
+  <link rel="icon" href="../../assets/mark.svg" type="image/svg+xml">
 </head>
-<body class="bg-white text-slate-900">
-<div class="max-w-4xl mx-auto px-6 py-16">
-
-  <a href="../index.html" class="text-sm text-slate-500 hover:text-black">← Back to Notes</a>
-
-  <h1 class="text-3xl font-semibold mt-6">Modal Analysis</h1>
-  <p class="mt-6 leading-8 text-slate-700">
-    Modal anaylsis is an essential topic to understand complex dynamical systems that arise in the field of aerospace
-    engineering.
-    </p>
-
-    <!-- Quick outline -->
-    <div class="mt-8 rounded-2xl border border-slate-200 p-6 bg-slate-50">
-      <p class="font-semibold">On this page</p>
-      <ul class="mt-3 list-disc pl-5 text-slate-700 space-y-1">
-        <li>1. Backgrounds</li>
-        <li>2. Dynamic Mode Decomposition</li>
-        <li>3. Koopman operator Theory and Extended Dynamic Mode Decomposition</li>
-        <li>4. Variants of Dynamic Mode Decomposition</li>
-      </ul>
-    </div>
-
-  <div class="mt-10 space-y-4">
-    <a href="01_background.html" class="block p-5 border rounded-2xl hover:bg-slate-50">
-      <h2 class="text-lg font-semibold">01. Background & notation</h2>
-      <p class="mt-1 text-slate-600">Snapshots, operators, least squares, SVD basics.</p>
-    </a>
-
-    <a href="02_dynamics_mode_decomposition.html" class="block p-5 border rounded-2xl hover:bg-slate-50">
-      <h2 class="text-lg font-semibold">02. Dynamic Mode Decomposition</h2>
-      <p class="mt-1 text-slate-600">$A=Y X^\dagger$, projection, and reduced operator.</p>
-    </a>
-
-    <a href="03_koopman_operator_theory_and_extended_dynamics_mode_decomposition.html" class="block p-5 border rounded-2xl hover:bg-slate-50">
-      <h2 class="text-lg font-semibold">03. Koopamn Operator Theory and Extended Dynamic Mode Decomposition/h2>
-      <p class="mt-1 text-slate-600">$A=Y X^\dagger$, projection, and reduced operator.</p>
-    </a>
-
-    <a href="04_variant_of_dynamic_mode_decomposition.html" class="block p-5 border rounded-2xl hover:bg-slate-50">
-      <h2 class="text-lg font-semibold">04. Variants of Dynamic Mode Decomp</h2>
-      <p class="mt-1 text-slate-600">$A=Y X^\dagger$, projection, and reduced operator.</p>
-    </a>
-  </div>
-
-</div>
+<body>
+  <main class="wrap reading">
+    <nav aria-label="Breadcrumb"><a href="../../index.html">Jiwoo Song</a> / <a href="../index.html">Research notes</a></nav>
+    <h1>Modal analysis</h1>
+    <p>How can we identify the dominant patterns of motion in a flow? These notes introduce dynamic mode decomposition (DMD) and its variants.</p>
+    <ol class="topics">
+      <li><a href="01_background.html">1. Background</a></li>
+      <li><a href="02_dynamics_mode_decomposition.html">2. Dynamic mode decomposition</a></li>
+      <li><a href="03_koopman_operator_theory_and_extended_dynamics_mode_decomposition.html">3. Koopman operator theory and extended DMD</a></li>
+      <li><a href="04_variant_of_dynamic_mode_decomposition.html">4. Variants of dynamic mode decomposition</a></li>
+    </ol>
+  </main>
 </body>
 </html>

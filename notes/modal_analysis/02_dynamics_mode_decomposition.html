@@ -1,56 +1,29 @@
-<!doctype html>
-<html>
+<!DOCTYPE html>
+<html lang="en">
 <head>
-<meta charset="utf-8">
-<title>Dynamic Mode Decomposition | Research Notes</title>
-<script src="https://cdn.tailwindcss.com"></script>
-<script src="../../assets/mathjax-config.js"></script>
-<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js"></script>
-
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dynamic mode decomposition | Modal analysis</title>
+  <link rel="stylesheet" href="../../assets/site.css">
+  <link rel="icon" href="../../assets/mark.svg" type="image/svg+xml">
+  <script src="../../assets/mathjax-config.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js"></script>
 </head>
-
-
-<body class="bg-white text-slate-900">
-<div class="max-w-4xl mx-auto px-6 py-16">
-
-<a href="index.html" class="text-sm text-slate-500 hover:text-black">
-← Back to DMD
-</a>
-
-<h1 class="text-3xl font-semibold mt-6">
-2. Dynamic Mode Decomposition
-</h1>
-
-<p class="mt-6 leading-8">
-   Consider a state vector $\vz = [\vz_1, \vz_2, \dots, \vz_N]$
-</p>
-
-<div class="bg-slate-50 p-4 rounded-xl mt-4">
-$$
-K = G^{-1} A
-$$
-</div>
-
-<p class="mt-6 leading-8">
-where $G$ and $A$ are empirical Gram matrices.
-</p>
-
-</div>
-<div class="mt-16 flex justify-between items-center text-sm">
-
-  <div class="mt-16 pt-8 border-t border-slate-200">
-  <div class="flex justify-between items-center max-w-2xl mx-auto text-sm">
-    <a href="01_background.html"
-       class="px-4 py-2 rounded-lg border border-slate-300 hover:bg-slate-50">
-       ← Previous
-    </a>
-
-    <a href="03_Koopman_theory.html"
-       class="px-4 py-2 rounded-lg border border-slate-300 hover:bg-slate-50">
-       Next →
-    </a>
-  </div>
-</div>
-</div>
+<body>
+  <main class="wrap reading">
+    <nav aria-label="Breadcrumb">
+      <a href="../../index.html">Jiwoo Song</a> / <a href="../index.html">Research notes</a> / <a href="index.html">Modal analysis</a>
+    </nav>
+    <h1>2. Dynamic mode decomposition</h1>
+    <p>Consider a state vector $\vz = [\vz_1, \vz_2, \dots, \vz_N]$. Dynamic mode decomposition (DMD) fits a linear operator that advances one snapshot of the state to the next.</p>
+    <p>For paired snapshot matrices $X$ and $Y$, the least-squares estimate is</p>
+    <div class="equation">$$ A = Y X^\dagger $$</div>
+    <p>Here $X^\dagger$ denotes the Moore–Penrose pseudoinverse of $X$.</p>
+    <p><a href="https://arxiv.org/abs/1312.0041">Tu et al. on dynamic mode decomposition&nbsp;↗</a></p>
+    <nav class="pager" aria-label="Series">
+      <a rel="prev" href="01_background.html">← Background</a>
+      <a rel="next" href="03_koopman_operator_theory_and_extended_dynamics_mode_decomposition.html">Extended DMD →</a>
+    </nav>
+  </main>
 </body>
 </html>
