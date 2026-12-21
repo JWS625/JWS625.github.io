@@ -89,7 +89,7 @@
           <h2 id="research-title">Research</h2>
           <a href="#publications">View publications <span aria-hidden="true">↓</span></a>
         </div>
-        <article class="project">
+        <article id="attractors" class="project">
           <a class="figure" href="assets/ks_chaotic_prediction.png" aria-label="Enlarge the chaotic flow example">
             <img src="assets/ks_chaotic_prediction.png" width="1772" height="904"
                  alt="A chaotic flow example comparing reference data with predictions and error maps for diffusion maps and radial basis function kernels.">
@@ -102,12 +102,12 @@
             </p>
             <div class="links">
               <a href="https://doi.org/10.1016/j.jcp.2026.115675" aria-label="Journal article in the Journal of Computational Physics">Journal article <span aria-hidden="true">↗</span></a>
-              <a href="papers/dm-krr-2025.html">Paper details <span aria-hidden="true">→</span></a>
+              <a href="papers/dm-krr-2025.html" aria-label="Paper details for the DM-KRR article">Paper details <span aria-hidden="true">→</span></a>
             </div>
           </div>
         </article>
 
-        <article class="project">
+        <article id="flutter" class="project">
           <a class="figure" href="assets/flutter_boundary_prediction.png" aria-label="Enlarge the flutter boundary plot">
             <img src="assets/flutter_boundary_prediction.png" width="1426" height="800" loading="lazy"
                  alt="Analytical and predicted eigenvalues near the flutter boundary.">
@@ -119,12 +119,13 @@
               model to track how oscillations change with flight conditions and predict the flutter boundary.
             </p>
             <div class="links">
-              <a href="https://doi.org/10.2514/1.J065836" aria-label="AIAA Journal paper on flutter dynamics">AIAA Journal <span aria-hidden="true">↗</span></a>
+              <a href="https://doi.org/10.2514/1.J065836" aria-label="Journal article on supercritical flutter in AIAA Journal">Journal article <span aria-hidden="true">↗</span></a>
+              <a href="papers/koopman-flutter-2026.html" aria-label="Paper details for the 2026 article on supercritical flutter">Paper details <span aria-hidden="true">→</span></a>
             </div>
           </div>
         </article>
 
-        <article class="project">
+        <article id="modal-analysis" class="project">
           <a class="figure" href="assets/SPOD_modes_MVGPR.png" aria-label="Enlarge the comparison of flow modes">
             <img src="assets/SPOD_modes_MVGPR.png" width="1874" height="766" loading="lazy"
                  alt="Dominant modes extracted by spectral proper orthogonal decomposition and multivariate Gaussian process regression.">
@@ -136,12 +137,13 @@
               process regression to identify the dominant patterns in a flow from these measurements.
             </p>
             <div class="links">
-              <a href="https://doi.org/10.2514/1.J064185" aria-label="AIAA Journal paper on modal analysis">AIAA Journal <span aria-hidden="true">↗</span></a>
+              <a href="https://doi.org/10.2514/1.J064185" aria-label="Journal article on modal analysis in AIAA Journal">Journal article <span aria-hidden="true">↗</span></a>
+              <a href="papers/mvgpr-2025.html" aria-label="Paper details for the 2025 article on modal analysis">Paper details <span aria-hidden="true">→</span></a>
             </div>
           </div>
         </article>
 
-        <article class="project">
+        <article id="rotorcraft" class="project">
           <a class="figure" href="assets/uh60_blade_cs.png" aria-label="Enlarge the rotor blade cross-section">
             <img src="assets/uh60_blade_cs.png" width="1634" height="362" loading="lazy"
                  alt="Cross-section showing the internal structure of a composite rotor blade.">
@@ -154,12 +156,12 @@
             </p>
             <div class="links">
               <a href="https://doi.org/10.4050/F-0081-2025-0338">Forum paper <span aria-hidden="true">↗</span></a>
-              <a href="https://www.researchgate.net/publication/393307901_Multi-objective_Optimization_of_Rotorcraft_Blade_Structure_with_Multi-disciplinary_Constraints">ResearchGate <span aria-hidden="true">↗</span></a>
+              <a href="papers/rotorcraft-blade-2025.html" aria-label="Paper details for the 2025 rotorcraft blade paper">Paper details <span aria-hidden="true">→</span></a>
             </div>
           </div>
         </article>
 
-        <details>
+        <details id="numerical-methods">
           <summary>Numerical methods and spectral analysis</summary>
           <p>
             How much can we trust the modes we extract from a finite set of measurements?
@@ -170,6 +172,9 @@
           <p>
             For large kernel matrices, I study how numerical precision, stable factorizations,
             and parallel computation across GPUs affect accuracy and speed.
+          </p>
+          <p class="links">
+            <a href="research/numerical-methods.html">Research details <span aria-hidden="true">→</span></a>
           </p>
         </details>
         <details id="support">
@@ -212,10 +217,10 @@
               <a href="https://doi.org/10.1016/j.jcp.2026.115675">Learning solution operator of dynamical systems with diffusion maps kernel ridge regression</a>
               <p><strong>Jiwoo Song</strong>, Daning Huang, and John Harlim · <em>Journal of Computational Physics</em> 572, article 115675</p>
               <div class="links">
-                <a href="papers/dm-krr-2025.html">Details</a>
+                <a href="papers/dm-krr-2025.html" aria-label="Details for the DM-KRR article">Details</a>
                 <a href="https://arxiv.org/abs/2512.17203">arXiv:2512.17203</a>
-                <a href="https://arxiv.org/pdf/2512.17203">PDF</a>
-                <a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=eOgOXM0AAAAJ&amp;citation_for_view=eOgOXM0AAAAJ:YsMSGLbcyi4C">Scholar</a>
+                <a href="https://arxiv.org/pdf/2512.17203" aria-label="PDF of the preprint for the DM-KRR article">PDF</a>
+                <a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=eOgOXM0AAAAJ&amp;citation_for_view=eOgOXM0AAAAJ:YsMSGLbcyi4C" aria-label="Scholar record for the DM-KRR article">Scholar</a>
               </div>
             </div>
           </li>
@@ -223,14 +228,26 @@
             <span class="date">2026</span>
             <div>
               <a href="https://doi.org/10.2514/1.J065836">Toward the Global Description of Supercritical Flutter Dynamics via Koopman Theory</a>
-              <p><strong>Jiwoo Song</strong> and Daning Huang · <em>AIAA Journal</em></p>
+              <p><strong>Jiwoo Song</strong> and Daning Huang · <em>AIAA Journal</em> 64(4), 2268–2287</p>
+              <div class="links">
+                <a href="papers/koopman-flutter-2026.html" aria-label="Details for the 2026 article on supercritical flutter">Details</a>
+                <a href="https://arxiv.org/abs/2505.14697">arXiv:2505.14697</a>
+                <a href="https://arxiv.org/pdf/2505.14697" aria-label="PDF of the preprint for the 2026 article on supercritical flutter">PDF</a>
+                <a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=eOgOXM0AAAAJ&amp;citation_for_view=eOgOXM0AAAAJ:zYLM7Y9cAGgC" aria-label="Scholar record for the 2026 article on supercritical flutter">Scholar</a>
+              </div>
             </div>
           </li>
           <li>
             <span class="date">2025</span>
             <div>
               <a href="https://doi.org/10.2514/1.J064185">Modal Analysis of Spatiotemporal Data via Multivariate Gaussian Process Regression</a>
-              <p><strong>Jiwoo Song</strong> and Daning Huang · <em>AIAA Journal</em></p>
+              <p><strong>Jiwoo Song</strong> and Daning Huang · <em>AIAA Journal</em> 63(2), 732–749</p>
+              <div class="links">
+                <a href="papers/mvgpr-2025.html" aria-label="Details for the 2025 article on modal analysis">Details</a>
+                <a href="https://arxiv.org/abs/2403.13118">arXiv:2403.13118</a>
+                <a href="https://arxiv.org/pdf/2403.13118" aria-label="PDF of the preprint for the 2025 article on modal analysis">PDF</a>
+                <a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=eOgOXM0AAAAJ&amp;citation_for_view=eOgOXM0AAAAJ:d1gkVwhDpl0C" aria-label="Scholar record for the 2025 article on modal analysis">Scholar</a>
+              </div>
             </div>
           </li>
         </ul>
@@ -242,20 +259,33 @@
             <div>
               <a href="https://doi.org/10.4050/F-0081-2025-0338">Multi-objective Optimization of Rotorcraft Blade Structure with Multi-disciplinary Constraints</a>
               <p><strong>Jiwoo Song</strong>, R. Haehnel, D. Huang, J. Zhang, and E. Smith · <em>Vertical Flight Society Forum</em></p>
+              <div class="links">
+                <a href="papers/rotorcraft-blade-2025.html" aria-label="Details for the 2025 rotorcraft blade paper">Details</a>
+                <a href="https://www.researchgate.net/publication/393307901_Multi-objective_Optimization_of_Rotorcraft_Blade_Structure_with_Multi-disciplinary_Constraints">ResearchGate</a>
+                <a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=eOgOXM0AAAAJ&amp;citation_for_view=eOgOXM0AAAAJ:UeHWp8X0CEIC" aria-label="Scholar record for the 2025 rotorcraft blade paper">Scholar</a>
+              </div>
             </div>
           </li>
           <li>
             <span class="date">2024</span>
             <div>
               <a href="https://doi.org/10.2514/6.2024-2266">Parametrized Global Linearization Models for Flutter Prediction</a>
-              <p><strong>Jiwoo Song</strong>, Yin Yu, and Daning Huang · <em>AIAA SciTech Forum</em></p>
+              <p><strong>Jiwoo Song</strong>, Yin Yu, and Daning Huang · <em>AIAA SciTech Forum</em>, paper 2024-2266</p>
+              <div class="links">
+                <a href="papers/flutter-prediction-2024.html" aria-label="Details for the 2024 conference paper on flutter prediction">Details</a>
+                <a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=eOgOXM0AAAAJ&amp;citation_for_view=eOgOXM0AAAAJ:9yKSN-GCB0IC" aria-label="Scholar record for the 2024 conference paper on flutter prediction">Scholar</a>
+              </div>
             </div>
           </li>
           <li>
             <span class="date">2023</span>
             <div>
               <a href="https://doi.org/10.2514/6.2023-4350">Modal Analysis of Spatiotemporal Data via Multi-fidelity Multi-variate Gaussian Processes</a>
-              <p><strong>Jiwoo Song</strong> and Daning Huang · <em>AIAA Aviation Forum</em></p>
+              <p><strong>Jiwoo Song</strong> and Daning Huang · <em>AIAA Aviation Forum</em>, paper 2023-4350</p>
+              <div class="links">
+                <a href="papers/multi-fidelity-gp-2023.html" aria-label="Details for the 2023 conference paper on modal analysis">Details</a>
+                <a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=eOgOXM0AAAAJ&amp;citation_for_view=eOgOXM0AAAAJ:u-x6o8ySG0sC" aria-label="Scholar record for the 2023 conference paper on modal analysis">Scholar</a>
+              </div>
             </div>
           </li>
         </ul>

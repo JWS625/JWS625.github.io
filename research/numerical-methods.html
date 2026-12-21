@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="../assets/site.css">
+  <link rel="icon" href="../assets/mark.svg" type="image/svg+xml">
+  <title>Numerical methods and spectral analysis | Jiwoo Song</title>
+  <meta name="description" content="Jiwoo Song studies the reliability of Koopman modes estimated from finite data and the numerical stability of large kernel computations.">
+</head>
+
+<body>
+<main class="wrap reading">
+  <nav aria-label="Breadcrumb">
+    <a href="../index.html">Jiwoo Song</a> / <a href="../index.html#research">Research</a>
+  </nav>
+  <h1>Numerical methods and spectral analysis</h1>
+
+  <p>
+    A set of measurements may suggest that a system oscillates at a particular frequency.
+    Would we find the same frequency if we collected more data or changed the way we solved
+    the equations? I study how these choices affect the modes we extract from nonlinear systems.
+  </p>
+
+  <h2>Which modes can we trust?</h2>
+  <p>
+    I use extended dynamic mode decomposition (EDMD) and its kernel variant (KDMD) to
+    approximate the Koopman operator from observations. A residual measures how closely
+    a candidate eigenfunction satisfies the eigenvalue equation. Pseudospectra show where
+    small changes to the operator can have a large effect on its spectrum.
+  </p>
+  <p>
+    I use these diagnostics to study how the number of observations, the conditioning of
+    the matrices, and the choice of regularization affect the computed modes.
+  </p>
+
+  <h2>Computing with large kernel matrices</h2>
+  <p>
+    A kernel matrix compares every pair of observations. Doubling the number of observations
+    quadruples the number of entries in the full matrix. I study how to distribute these
+    calculations across GPUs and how the choice of numerical precision and matrix
+    factorization affects the speed and accuracy of the solution.
+  </p>
+
+  <h2>Related papers</h2>
+  <ul>
+    <li><a href="../papers/koopman-flutter-2026.html">Toward the Global Description of Supercritical Flutter Dynamics via Koopman Theory</a></li>
+    <li><a href="../papers/dm-krr-2025.html">Learning solution operator of dynamical systems with diffusion maps kernel ridge regression</a></li>
+  </ul>
+</main>
+</body>
+</html>
